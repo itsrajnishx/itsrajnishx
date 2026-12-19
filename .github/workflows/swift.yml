@@ -1,0 +1,29 @@
+name: Swift checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.swift'
+      - 'Package.swift'
+      - '.github/workflows/swift.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Build SwiftUI and test example logic
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Show toolchain
+        run: swift --version
+      - name: Compile previews and run unit tests
+        run: swift test
+      - name: Check the standalone timetable example
+        run: swift examples/NextClass.swift
