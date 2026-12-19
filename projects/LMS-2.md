@@ -4,7 +4,7 @@
 
 I designed LMS 2 around two things I do on campus. Between lectures, I check where to go. When I plan the rest of my week, I need to see a whole day at once.
 
-![SwiftUI previews showing attendance and class details on Home, and a calendar with the selected day’s timetable](lms-2.png)
+<p align="center"><img src="lms-2.png" width="570" alt="SwiftUI previews showing attendance on Home and the selected day’s timetable in Calendar"></p>
 
 *SwiftUI previews with sample student and course data.*
 
@@ -19,4 +19,6 @@ Suppose it’s 10:15 and the timetable arrives in the order 14:00, 09:00, 11:00.
 
 To run the example from the repository root on a Mac with Swift installed, use `swift examples/NextClass.swift`.
 
-[Back to my profile](../README.md) · [See MediBook](MediBook.md)
+The script treats a class starting right now as upcoming. It ignores tomorrow’s classes until midnight in the campus time zone. When two classes start at the same time, the first one in the timetable wins.
+
+[Run the demos](../DEMOS.md) · [See MediBook](MediBook.md) · [Back to my profile](https://github.com/itsrajnishx)

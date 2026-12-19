@@ -1,33 +1,36 @@
-# Rajnish Kumar Meena
-
-**iOS developer** · Jaipur · [LinkedIn](https://www.linkedin.com/in/rajnish-meena/) · [Swift code](examples/NextClass.swift)
-
-I build iPhone apps with Swift and SwiftUI. I use MVVM to keep business logic out of my views.
-
-## Selected iOS projects
+<img src="assets/intro.svg" width="100%" alt="Rajnish Kumar Meena · iOS Developer · Swift, SwiftUI and Firebase">
 
 <p align="center">
-  <a href="projects/LMS-2.md"><img src="projects/lms-2.png" width="48%" alt="LMS 2 · SwiftUI previews of Home and Calendar"></a>
-  <a href="projects/MediBook.md"><img src="projects/medibook.png" width="48%" alt="MediBook · Doctor search and booking mockups"></a>
+  <a href="https://www.linkedin.com/in/rajnish-meena/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="DEMOS.md"><strong>Try the SwiftUI demos</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/itsrajnishx/itsrajnishx/actions/workflows/swift.yml"><img src="https://github.com/itsrajnishx/itsrajnishx/actions/workflows/swift.yml/badge.svg?branch=main" alt="Swift build and test results" align="center"></a>
 </p>
 
-*LMS 2 SwiftUI previews and MediBook mockups, both with sample data.*
+I build iPhone apps in Jaipur, India, and I’m **open to iOS developer roles**. I started LMS 2 so I could find my next classroom while walking across campus.
 
-[**LMS 2**](projects/LMS-2.md) · Student planner<br>
-Between lectures, I want to know where to go next. I put the class time and room together on Home. In Calendar, the selected date stays visible above the timetable.
+## Selected work
 
-[**MediBook**](projects/MediBook.md) · Appointment prototype<br>
-I designed the search for patients who know the specialty they need but don’t have a doctor’s name. They can compare time slots and review the visit before confirming.
+<p align="center">
+  <a href="projects/LMS-2.md"><img src="projects/lms-2.png" width="48%" alt="Explore LMS 2 · SwiftUI previews of Home and Calendar"></a>
+  <a href="projects/MediBook.md"><img src="projects/medibook.png" width="48%" alt="Explore MediBook · Specialty search and appointment mockups"></a>
+</p>
+<p align="center"><sub>LMS 2 SwiftUI previews and MediBook mockups use sample data.</sub></p>
 
-**Clothing store** · E-commerce app<br>
-I used Firebase Authentication for sign-in and Core Data to keep the cart and wishlist between visits.
+**[LMS 2](projects/LMS-2.md) · Student planner**<br>
+I put the class time and room together on Home. The [Swift example](examples/NextClass.swift) finds the next class in one pass, even when the timetable arrives out of order.
 
-## Which class comes next?
+**[MediBook](projects/MediBook.md) · Appointment prototype**<br>
+Patients can start with a specialty if they don’t know a doctor’s name. In the [SwiftUI picker](Sources/PortfolioDemos/AppointmentPicker.swift), changing the date clears the previous time so the patient can choose again.
 
-It’s 10:15 and the timetable lists classes at 14:00, 09:00 and 11:00. Taking the first future class would skip the 11:00 lab. [NextClass.swift](examples/NextClass.swift) finds it in one pass. This standalone sample includes eight checks for empty schedules, ties and other edge cases.
+**[Clothing store](projects/Store.md) · Shopping cart**<br>
+I used Firebase Authentication for sign-in and Core Data to save the cart and wishlist. The [standalone cart demo](Sources/PortfolioDemos/CartView.swift) shows how I keep different sizes of the same shirt on separate lines.
 
-## About me
+## How I work
+
+I use SwiftUI and MVVM to separate the screen from the rules behind it. The [booking tests](Tests/PortfolioDemosTests/AppointmentSelectionTests.swift) cover availability changes. The [cart tests](Tests/PortfolioDemosTests/ShoppingCartTests.swift) check quantities, sizes and totals.
 
 I study Computer Science (AI & ML) at Suresh Gyan Vihar University. I completed an AI internship at IncodeVision and now explore automation with Python.
 
-**I’m open to iOS developer roles.** [Let’s connect on LinkedIn](https://www.linkedin.com/in/rajnish-meena/).
+[Connect with me on LinkedIn](https://www.linkedin.com/in/rajnish-meena/)

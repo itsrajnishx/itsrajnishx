@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1440 380" width="1440" height="380" role="img"
+     aria-labelledby="title subtitle">
+  <title id="title">Rajnish Kumar Meena · iOS Developer</title>
+  <desc id="subtitle">Swift, SwiftUI and Firebase. Three translucent app tiles move gently above a blue background.</desc>
+  <style>
+    .type { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif }
+    @keyframes lift { 0%, 100% { transform:translateY(0) } 50% { transform:translateY(-10px) } }
+    @keyframes drift { 0%, 100% { transform:translateX(0) } 50% { transform:translateX(15px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .top { animation:lift 6.4s ease-in-out infinite }
+      .middle { animation:lift 6.4s .55s ease-in-out infinite }
+      .lower { animation:lift 6.4s 1.1s ease-in-out infinite }
+      .halo { animation:drift 9s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1440" height="380" rx="36"/></clipPath>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#060d1c"/><stop offset=".54" stop-color="#0a1633"/><stop offset="1" stop-color="#071637"/>
+    </linearGradient>
+    <radialGradient id="indigo">
+      <stop stop-color="#485df9" stop-opacity=".95"/><stop offset=".6" stop-color="#254be3" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#1427c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aqua">
+      <stop stop-color="#2eeffe" stop-opacity=".8"/><stop offset="1" stop-color="#008bdf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".82" y2="1">
+      <stop stop-color="#fff"/><stop offset=".18" stop-color="#b9ffff"/><stop offset=".46" stop-color="#98ccff" stop-opacity=".33"/>
+      <stop offset=".86" stop-color="#7cdfff"/><stop offset="1" stop-color="#eefbff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".18" y1="0" x2=".8" y2="1">
+      <stop stop-color="#b0feff"/><stop offset=".12" stop-color="#58d9ff"/><stop offset=".48" stop-color="#2377fa"/>
+      <stop offset=".9" stop-color="#2344db"/><stop offset="1" stop-color="#5783ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2=".9" y2=".97">
+      <stop stop-color="#ecfaff" stop-opacity=".63"/><stop offset=".4" stop-color="#5270ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#95eaff" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="light" x1=".15" y1="0" x2=".3" y2="1">
+      <stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#c4f5ff" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="letters"><stop stop-color="#99edff"/><stop offset="1" stop-color="#96bfff"/></linearGradient>
+    <linearGradient id="sweep">
+      <stop stop-color="#41a6ff" stop-opacity="0"/><stop offset=".55" stop-color="#71ebff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#bbdaff" stop-opacity=".14"/>
+    </linearGradient>
+    <rect id="tile" x="-113" y="-113" width="226" height="226" rx="53"/>
+    <path id="wave" d="M 535,405 C 784,408 867,320 952,185 S 1170,-82 1540,2"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="380" fill="url(#night)"/>
+    <g class="halo">
+      <ellipse cx="1134" cy="265" rx="508" ry="390" fill="url(#indigo)"/>
+      <ellipse cx="1332" cy="-12" rx="385" ry="330" fill="url(#aqua)" opacity=".72"/>
+    </g>
+    <g fill="none" stroke="url(#sweep)" stroke-width="1.4">
+      <use xlink:href="#wave" x="-105" y="-20"/><use xlink:href="#wave" x="-84" y="-16"/>
+      <use xlink:href="#wave" x="-63" y="-12"/><use xlink:href="#wave" x="-42" y="-8"/>
+      <use xlink:href="#wave" x="-21" y="-4"/><use xlink:href="#wave"/>
+      <use xlink:href="#wave" x="21" y="4"/><use xlink:href="#wave" x="42" y="8"/>
+      <use xlink:href="#wave" x="63" y="12"/><use xlink:href="#wave" x="84" y="16"/>
+      <use xlink:href="#wave" x="105" y="20"/><use xlink:href="#wave" x="126" y="24"/>
+      <use xlink:href="#wave" x="147" y="28"/><use xlink:href="#wave" x="168" y="32"/>
+      <use xlink:href="#wave" x="189" y="36"/><use xlink:href="#wave" x="210" y="40"/>
+      <use xlink:href="#wave" x="231" y="44"/><use xlink:href="#wave" x="252" y="48"/>
+      <use xlink:href="#wave" x="273" y="52"/><use xlink:href="#wave" x="294" y="56"/>
+    </g>
+    <g class="type">
+      <text x="78" y="106" font-size="34" font-weight="600" letter-spacing="3.4" fill="url(#letters)">iOS DEVELOPER</text>
+      <text x="73" y="210" font-size="78" font-weight="700" letter-spacing="-3.6" fill="#f9fcff">Rajnish Kumar Meena</text>
+      <text x="78" y="291" font-size="37" font-weight="400" fill="#c0d3eb">Swift<tspan dx="20" fill="#6c90c0">/</tspan><tspan dx="20">SwiftUI</tspan><tspan dx="20" fill="#6c90c0">/</tspan><tspan dx="20">Firebase</tspan></text>
+    </g>
+    <g transform="translate(1231 185) rotate(18)">
+      <g class="lower">
+        <use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5"/>
+        <use xlink:href="#tile" fill="none" stroke="#b4edff" stroke-width="1" transform="scale(.955)" opacity=".45"/>
+      </g>
+    </g>
+    <g transform="translate(1171 197) rotate(5)">
+      <g class="middle">
+        <use xlink:href="#tile" fill="#15226c" opacity=".42" y="10"/>
+        <use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.6"/>
+        <use xlink:href="#tile" fill="none" stroke="#cff4ff" stroke-width="1.3" transform="scale(.95)" opacity=".48"/>
+      </g>
+    </g>
+    <g transform="translate(1109 190) rotate(-10)">
+      <g class="top">
+        <use xlink:href="#tile" fill="#010e48" opacity=".3" x="3" y="14"/>
+        <use xlink:href="#tile" fill="url(#blue)" stroke="url(#rim)" stroke-width="4"/>
+        <use xlink:href="#tile" fill="none" stroke="#d5faff" stroke-width="1.5" transform="scale(.947)" opacity=".5"/>
+        <path d="M-103 14V-56Q-103-103-54-103H56Q98-103 103-60C33-64 16 5-103 14Z" fill="url(#light)" opacity=".58"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+          <path d="M-40 -32L-73 0L-40 32M40 -32L73 0L40 32M15 -57L-15 57" stroke="#071b75" opacity=".24" transform="translate(0 5)"/>
+          <path d="M-40 -32L-73 0L-40 32M40 -32L73 0L40 32M15 -57L-15 57" stroke="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
